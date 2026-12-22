@@ -4,21 +4,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To-Do List</title>
+    <title>To-Do List Application</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
+    <!-- LOGIN / REGISTER SECTION -->
+    <div class="auth-container" id="authContainer">
 
-        <header>
-            <h1>My Tasks</h1>
-            <p>Organize your day and stay productive.</p>
+        <h1 id="authTitle">Welcome Back</h1>
+        <p id="authSubtitle">Login to manage your tasks.</p>
+
+        <form id="authForm">
+
+            <input type="text" id="name"
+                placeholder="Enter your name" class="auth-input"
+                style="display: none;">
+
+            <input type="email" id="email"
+                placeholder="Enter your email" class="auth-input"
+                required>
+
+            <input type="password" id="password"
+                placeholder="Enter your password" class="auth-input"
+                required>
+
+            <button type="submit" id="authBtn">Login</button>
+
+        </form>
+
+        <p class="auth-switch">
+            <span id="switchText">Don't have an account?</span>
+            <a href="#" id="switchBtn">Register</a>
+        </p>
+
+        <p id="authMessage"></p>
+
+    </div>
+
+
+    <!-- TODO APPLICATION SECTION -->
+    <div class="container" id="todoContainer" style="display: none;">
+
+        <header class="app-header">
+            <div>
+                <h1>My Tasks</h1>
+                <p>Organize your day and stay productive.</p>
+                <p id="welcomeUser"></p>
+            </div>
+
+            <button id="logoutBtn">Logout</button>
         </header>
 
         <div class="task-input">
             <input type="text" id="taskInput"
                 placeholder="Enter your task...">
+
             <button id="addBtn">Add Task</button>
         </div>
 
@@ -35,10 +76,13 @@
 
         <ul id="taskList"></ul>
 
-        <p id="emptyMessage">No tasks available. Add your first task!</p>
+        <p id="emptyMessage">
+            No tasks available. Add your first task!
+        </p>
 
     </div>
 
     <script src="script.js"></script>
+
 </body>
 </html>
