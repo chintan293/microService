@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My Tasks</h1>
+            <p>Organize your day and stay productive.</p>
+        </header>
+
+        <div class="task-input">
+            <input type="text" id="taskInput"
+                placeholder="Enter your task...">
+            <button id="addBtn">Add Task</button>
+        </div>
+
+        <div class="task-info">
+            <h3>Task List</h3>
+            <span id="taskCount">0 Tasks</span>
+        </div>
+
+        <div class="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="pending">Pending</button>
+            <button class="filter" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <p id="emptyMessage">No tasks available. Add your first task!</p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
